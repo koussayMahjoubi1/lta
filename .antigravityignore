@@ -1,0 +1,7 @@
+Front/
+node_modules/
+.pnpm-store/
+build/
+dist/
+.next/
+*.log

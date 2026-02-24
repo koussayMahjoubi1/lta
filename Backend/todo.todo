@@ -1,0 +1,5 @@
+add facebook auth 
+add google auth
+npm install passport passport-google-oauth20 passport-facebook
+
+country-state-city    npm i country-state-city
